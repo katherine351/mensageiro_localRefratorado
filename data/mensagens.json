@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "usuario": "Isa",
+    "texto": "hello",
+    "data": "2026-11-19T18:52:21.511Z"
+  },
+  {
+    "id": 2,
+    "usuario": "isa",
+    "texto": "teste",
+    "data": "2026-11-26T13:45:42.859Z"
+  },
+  {
+    "id": 3,
+    "usuario": "Aluno Teste",
+    "texto": "Mensagem enviada pelo MVC",
+    "data": "2026-11-26T14:43:00.345Z"
+  },
+  {
+    "id": 4,
+    "usuario": "52",
+    "texto": "Mensagem enviada pelo MVC",
+    "data": "2026-11-26T14:49:17.742Z"
+  }
+]
